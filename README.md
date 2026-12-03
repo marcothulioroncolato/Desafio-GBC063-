@@ -15,4 +15,4 @@ Resumo do Problema
   - Eliminar inimigo: +50
   - Eliminar todos os inimigos (Vitória): +100
   - Morte (Bomba/Inimigo): -100
-  - Custo por passo: -1
+  - Custo por passo: -0.1
